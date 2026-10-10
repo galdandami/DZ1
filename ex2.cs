@@ -4,6 +4,7 @@ class Program
     {
         Task1();
         Task2();
+        Task3();
         Task4();
         Task5();
     }
@@ -68,6 +69,24 @@ class Program
         {
             Console.WriteLine("Программа закончила работу");
         }
+        Console.WriteLine();
+    }
+
+    static void Task3()
+    {
+        Console.WriteLine("Задача 3. Что пить по профессии");
+        Console.Write("Кто ты: ");
+        string who = Console.ReadLine();
+
+        string drink = "Beer";
+        if (who == "Jabroni") drink = "Patron Tequila";
+        else if (who == "School Counselor") drink = "Anything with Alcohol";
+        else if (who == "Programmer") drink = "Hipster Craft Beer";
+        else if (who == "Bike Gang Member") drink = "Moonshine";
+        else if (who == "Politician") drink = "Your tax dollars";
+        else if (who == "Rapper") drink = "Cristal";
+
+        Console.WriteLine($"Тебе: {drink}");
         Console.WriteLine();
     }
 
